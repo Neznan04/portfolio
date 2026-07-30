@@ -3,503 +3,212 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>John Doe P. Mayor | Solar Operations & Project Coordinator</title>
-    <!-- FontAwesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>John Doe P. Mayor - Operations, Support & Virtual Assistant Portfolio</title>
     <style>
-        /* CSS RESET & VARIABLES */
         * {
+            box-sizing: border-box;
             margin: 0;
             padding: 0;
-            box-sizing: border-box;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            scroll-behavior: smooth;
         }
-
-        :root {
-            --primary: #0F172A; /* Deep Navy Blue */
-            --secondary: #0284C7; /* Solar Blue */
-            --accent: #EAB308; /* Sun Yellow */
-            --bg-light: #F8FAFC; /* Slate Light */
-            --text-dark: #1E293B;
-            --text-muted: #64748B;
-            --white: #FFFFFF;
-        }
-
         body {
-            background-color: var(--bg-light);
-            color: var(--text-dark);
+            background-color: #f8fafc;
+            color: #334155;
             line-height: 1.6;
         }
-
-        /* NAVIGATION */
-        nav {
-            background-color: var(--primary);
-            position: fixed;
-            width: 100%;
-            top: 0;
-            z-index: 1000;
-            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
-        }
-
-        .nav-container {
-            max-width: 1100px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 1rem 2rem;
-        }
-
-        .logo {
-            color: var(--white);
-            font-size: 1.3rem;
-            font-weight: 700;
-            letter-spacing: 1px;
-        }
-
-        .logo span {
-            color: var(--accent);
-        }
-
-        .nav-links {
-            display: flex;
-            list-style: none;
-            gap: 2rem;
-        }
-
-        .nav-links a {
-            color: var(--white);
-            text-decoration: none;
-            font-weight: 500;
-            font-size: 0.95rem;
-            transition: color 0.3s ease;
-        }
-
-        .nav-links a:hover {
-            color: var(--accent);
-        }
-
-        /* HERO SECTION */
         header {
-            background: linear-gradient(135deg, var(--primary) 60%, #1e293b 100%);
-            color: var(--white);
-            padding: 8rem 2rem 5rem;
+            background: linear-gradient(135deg, #1e293b, #0f172a);
+            color: #ffffff;
+            padding: 60px 20px;
             text-align: center;
-            position: relative;
         }
-
-        .hero-container {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
         header h1 {
-            font-size: 2.8rem;
-            margin-bottom: 0.5rem;
-            letter-spacing: 1px;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
         }
-
-        header h2 {
-            font-size: 1.3rem;
-            color: var(--accent);
-            font-weight: 500;
-            margin-bottom: 1.5rem;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-        }
-
         header p {
-            font-size: 1.1rem;
-            color: #cbd5e1;
-            margin-bottom: 2rem;
-            line-height: 1.8;
+            font-size: 1.2rem;
+            color: #94a3b8;
         }
-
-        .contact-info-strip {
-            display: flex;
-            justify-content: center;
-            gap: 2rem;
-            flex-wrap: wrap;
-            margin-bottom: 2rem;
-        }
-
-        .contact-item {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
+        .contact-info {
+            margin-top: 15px;
             font-size: 0.95rem;
-            color: #e2e8f0;
         }
-
-        .contact-item i {
-            color: var(--accent);
-        }
-
-        .btn-cta {
-            background-color: var(--secondary);
-            color: var(--white);
-            padding: 0.8rem 1.8rem;
-            border-radius: 5px;
+        .contact-info a {
+            color: #38bdf8;
             text-decoration: none;
-            font-weight: 600;
-            display: inline-block;
-            transition: transform 0.2s ease, background-color 0.3s ease;
-            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.2);
+            margin: 0 10px;
         }
-
-        .btn-cta:hover {
-            background-color: #026ca3;
-            transform: translateY(-2px);
-        }
-
-        /* SECTION STYLING */
-        section {
-            padding: 5rem 2rem;
-            max-width: 1100px;
-            margin: 0 auto;
-        }
-
-        .section-title {
-            text-align: center;
-            font-size: 2rem;
-            margin-bottom: 3rem;
-            position: relative;
-            color: var(--primary);
-        }
-
-        .section-title::after {
-            content: '';
-            display: block;
-            width: 50px;
-            height: 4px;
-            background-color: var(--accent);
-            margin: 0.5rem auto 0;
-            border-radius: 2px;
-        }
-
-        /* SKILLS SECTION */
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 1.5rem;
-        }
-
-        .skill-card {
-            background-color: var(--white);
-            padding: 1.5rem;
-            border-radius: 8px;
-            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
-            border-left: 4px solid var(--secondary);
-            transition: transform 0.3s ease;
-        }
-
-        .skill-card:hover {
-            transform: translateY(-5px);
-        }
-
-        .skill-card h3 {
-            font-size: 1.1rem;
-            margin-bottom: 0.5rem;
-            color: var(--primary);
-        }
-
-        /* EXPERIENCE TIMELINE */
-        .timeline {
-            position: relative;
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        .timeline-item {
-            background-color: var(--white);
-            padding: 2rem;
-            border-radius: 8px;
-            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
-            margin-bottom: 2rem;
-            border-top: 4px solid var(--primary);
-        }
-
-        .timeline-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            flex-wrap: wrap;
-            margin-bottom: 1rem;
-            gap: 0.5rem;
-        }
-
-        .job-title {
-            font-size: 1.3rem;
-            font-weight: 700;
-            color: var(--primary);
-        }
-
-        .company-name {
-            color: var(--secondary);
-            font-weight: 600;
-            font-size: 1.1rem;
-        }
-
-        .job-date {
-            background-color: #f1f5f9;
-            color: var(--text-muted);
-            padding: 0.3rem 0.8rem;
-            border-radius: 20px;
-            font-size: 0.85rem;
-            font-weight: 600;
-        }
-
-        .job-details {
-            list-style-type: none;
-        }
-
-        .job-details li {
-            position: relative;
-            padding-left: 1.5rem;
-            margin-bottom: 0.75rem;
-            font-size: 0.95rem;
-            color: var(--text-dark);
-        }
-
-        .job-details li::before {
-            content: "➔";
-            position: absolute;
-            left: 0;
-            color: var(--accent);
-        }
-
-        /* EDUCATION & CREDENTIALS */
-        .edu-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 1.5rem;
+        .container {
             max-width: 900px;
-            margin: 0 auto;
+            margin: 40px auto;
+            padding: 0 20px;
         }
-
-        .edu-card {
-            background-color: var(--white);
-            padding: 1.5rem;
+        .card {
+            background: #ffffff;
             border-radius: 8px;
-            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
-            display: flex;
-            gap: 1rem;
-            align-items: flex-start;
+            padding: 30px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
         }
-
-        .edu-icon {
-            background-color: #f0fdf4;
-            color: var(--secondary);
-            padding: 0.8rem;
-            border-radius: 8px;
+        h2 {
+            color: #0f172a;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 8px;
+            margin-bottom: 20px;
             font-size: 1.5rem;
         }
-
-        .edu-info h3 {
-            font-size: 1.1rem;
-            color: var(--primary);
-            margin-bottom: 0.25rem;
+        ul {
+            list-style-type: none;
         }
-
-        .edu-info p {
-            font-size: 0.9rem;
-            color: var(--text-muted);
+        ul li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 12px;
         }
-
-        /* FOOTER */
-        footer {
-            background-color: var(--primary);
-            color: var(--white);
+        ul li::before {
+            content: "•";
+            color: #0284c7;
+            font-weight: bold;
+            font-size: 1.2rem;
+            position: absolute;
+            left: 0;
+            top: -2px;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        .skill-item {
+            background: #f1f5f9;
+            padding: 12px 15px;
+            border-radius: 6px;
+            font-weight: 600;
+            color: #334155;
             text-align: center;
-            padding: 3rem 2rem;
-            margin-top: 5rem;
         }
-
-        footer p {
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .cert-card {
+            border: 1px solid #e2e8f0;
+            border-left: 4px solid #0284c7;
+            padding: 15px;
+            border-radius: 6px;
+            background: #f8fafc;
+        }
+        .cert-card h3 {
+            font-size: 1.1rem;
+            color: #0f172a;
+            margin-bottom: 5px;
+        }
+        .cert-card p {
+            font-size: 0.85rem;
+            color: #64748b;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #64748b;
             font-size: 0.9rem;
-            color: #94a3b8;
-            margin-top: 1rem;
-        }
-
-        /* RESPONSIVE DESIGN */
-        @media (max-width: 768px) {
-            .nav-links {
-                display: none; /* Simplifies mobile presentation */
-            }
-
-            header h1 {
-                font-size: 2.2rem;
-            }
-
-            .contact-info-strip {
-                flex-direction: column;
-                gap: 0.8rem;
-                align-items: center;
-            }
-
-            .timeline-header {
-                flex-direction: column;
-            }
         }
     </style>
 </head>
 <body>
 
-    <!-- NAVIGATION BAR -->
-    <nav>
-        <div class="nav-container">
-            <div class="logo">JOHN <span>MAYOR</span></div>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#education">Education</a></li>
-            </ul>
-        </div>
-    </nav>
-
-    <!-- HERO HEADER -->
-    <header id="about">
-        <div class="hero-container">
-            <h1>John Doe P. Mayor</h1>
-            <h2>Solar Project Coordinator & Operations Support</h2>
-            <p>
-                Results-driven specialist with extensive experience supporting residential solar projects, utility interconnection workflows, and compliance management. Skilled at coordinating cross-functional teams, resolving field challenges, and managing end-to-end operational documentation to guarantee high-quality project completions.
-            </p>
-            
-            <div class="contact-info-strip">
-                <div class="contact-item">
-                    <i class="fa-solid fa-location-dot"></i>
-                    <span>Tanza, Cavite, Philippines</span>
-                </div>
-                <div class="contact-item">
-                    <i class="fa-solid fa-phone"></i>
-                    <span>0928-684-7960</span>
-                </div>
-                <div class="contact-item">
-                    <i class="fa-solid fa-envelope"></i>
-                    <span>johndoepulganmayor@gmail.com</span>
-                </div>
-            </div>
-
-            <a href="mailto:johndoepulganmayor@gmail.com" class="btn-cta"><i class="fa-solid fa-paper-plane"></i> Get In Touch</a>
+    <header>
+        <h1>John Doe P. Mayor</h1>
+        <p>Operations Coordinator | Field Dispatch Specialist | General Virtual Assistant</p>
+        <div class="contact-info">
+            📧 <a href="mailto:johndoepulganmayor@gmail.com">johndoepulganmayor@gmail.com</a> | 
+            📞 0928-684-7960 | 
+            📍 Philippines
         </div>
     </header>
 
-    <!-- CORE COMPETENCIES / SKILLS -->
-    <section id="skills">
-        <h2 class="section-title">Core Competencies</h2>
-        <div class="skills-grid">
-            <div class="skill-card">
-                <h3>Solar Operations</h3>
-                <p>Handling permitting, AHJ compliance, inspection tracking, and Permission to Operate (PTO) steps.</p>
-            </div>
-            <div class="skill-card">
-                <h3>Project Coordination</h3>
-                <p>Tracking critical project lifecycles, milestones, and maintaining strict quality records on CRMs.</p>
-            </div>
-            <div class="skill-card">
-                <h3>Utility & Stakeholder Liaison</h3>
-                <p>Bridging communications between municipal agencies, utility providers, on-site installers, and clients.</p>
-            </div>
-            <div class="skill-card">
-                <h3>Support & Relations</h3>
-                <p>Technical troubleshooting, billing resolution, and clear multi-channel customer communications.</p>
+    <div class="container">
+        <!-- About Section -->
+        <div class="card">
+            <h2>Professional Summary</h2>
+            <p>Versatile Operations Specialist and General Virtual Assistant with 8+ years of hands-on experience managing live operational workflows, dispatch schedules, client escalations, and technical support. Certified across digital administration skill sets including Data Entry, Lead Generation, Social Media Management, Graphic Design (Canva), and Meta Advertising.</p>
+        </div>
+
+        <!-- Certifications Section -->
+        <div class="card">
+            <h2>Certifications & Professional Development</h2>
+            <div class="cert-grid">
+                <div class="cert-card">
+                    <h3>General Virtual Assistance</h3>
+                    <p>Issued: June 25, 2026<br>VirtualAssist Online</p>
+                </div>
+                <div class="cert-card">
+                    <h3>Graphics Design</h3>
+                    <p>Issued: June 25, 2026<br>VirtualAssist Online</p>
+                </div>
+                <div class="cert-card">
+                    <h3>Lead Generation</h3>
+                    <p>Issued: June 25, 2026<br>VirtualAssist Online</p>
+                </div>
+                <div class="cert-card">
+                    <h3>Data Entry</h3>
+                    <p>Issued: June 25, 2026<br>VirtualAssist Online</p>
+                </div>
+                <div class="cert-card">
+                    <h3>Social Media Management</h3>
+                    <p>Issued: June 25, 2026<br>VirtualAssist Online</p>
+                </div>
+                <div class="cert-card">
+                    <h3>Facebook / Meta Advertising</h3>
+                    <p>Issued: June 25, 2026<br>VirtualAssist Online</p>
+                </div>
             </div>
         </div>
-    </section>
 
-    <!-- PROFESSIONAL EXPERIENCE -->
-    <section id="experience" style="background-color: #f1f5f9; width: 100vw; position: relative; left: 50%; right: 50%; margin-left: -50vw; margin-right: -50vw; padding: 5rem 2rem;">
-        <div style="max-width: 1100px; margin: 0 auto;">
-            <h2 class="section-title">Professional Experience</h2>
-            <div class="timeline">
-                
-                <!-- SUNRUN -->
-                <div class="timeline-item">
-                    <div class="timeline-header">
-                        <div>
-                            <div class="job-title">Project Coordinator</div>
-                            <div class="company-name">SUNRUN</div>
-                        </div>
-                        <span class="job-date">2022 - 2024</span>
-                    </div>
-                    <ul class="job-details">
-                        <li>Managed solar installation projects comprehensively from initial permitting through final inspection and full project completion.</li>
-                        <li>Coordinated precise field inspection scheduling with municipalities, local AHJs, field installation teams, and customers.</li>
-                        <li>Monitored permit approvals, field inspection outcomes, necessary corrective actions, and critical project milestones.</li>
-                        <li>Verified comprehensive project records and technical documentation for inspection readiness and strict compliance requirements.</li>
-                        <li>Tracked end-to-end project status through centralized CRM systems and maintained audit-ready, high-quality records.</li>
-                        <li>Worked actively with installers and field service teams to resolve inspection deficiencies and field quality issues.</li>
-                        <li>Supported Permission to Operate (PTO) processing and municipal utility interconnection workflows.</li>
-                        <li>Delivered clear, timely project progress updates directly to customers and key internal stakeholders.</li>
-                    </ul>
-                </div>
-
-                <!-- CONCENTRIX -->
-                <div class="timeline-item">
-                    <div class="timeline-header">
-                        <div>
-                            <div class="job-title">Customer Service Representative (Sprint Telco Account)</div>
-                            <div class="company-name">CONCENTRIX</div>
-                        </div>
-                        <span class="job-date">2018 - 2019</span>
-                    </div>
-                    <ul class="job-details">
-                        <li>Provided high-quality billing assistance, account management, and deep technical support while consistently maintaining strict service quality standards.</li>
-                    </ul>
-                </div>
-
-                <!-- EPERFORMAX -->
-                <div class="timeline-item">
-                    <div class="timeline-header">
-                        <div>
-                            <div class="job-title">Customer Service Representative (PayPal Account)</div>
-                            <div class="company-name">EPERFORMAX</div>
-                        </div>
-                        <span class="job-date">2014 - 2015</span>
-                    </div>
-                    <ul class="job-details">
-                        <li>Efficiently handled secure account support operations, complex payment inquiries, professional dispute resolution, and account documentation.</li>
-                    </ul>
-                </div>
-
+        <!-- Core Skills Section -->
+        <div class="card">
+            <h2>Core Areas of Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-item">Operations & Dispatch</div>
+                <div class="skill-item">General Virtual Assistance</div>
+                <div class="skill-item">Data Entry & CRM Auditing</div>
+                <div class="skill-item">B2B Lead Generation</div>
+                <div class="skill-item">Social Media Management</div>
+                <div class="skill-item">Graphics Design (Canva)</div>
+                <div class="skill-item">Facebook / Meta Ads</div>
+                <div class="skill-item">Client Support & Escalations</div>
             </div>
         </div>
-    </section>
 
-    <!-- EDUCATION -->
-    <section id="education">
-        <h2 class="section-title">Education & Background</h2>
-        <div class="edu-grid">
-            
-            <div class="edu-card">
-                <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
-                <div class="edu-info">
-                    <h3>Bachelor of Science in Criminology</h3>
-                    <p>Our Lady of Fatima University</p>
-                </div>
-            </div>
-
-            <div class="edu-card">
-                <div class="edu-icon"><i class="fa-solid fa-laptop-code"></i></div>
-                <div class="edu-info">
-                    <h3>Computer Engineering Technology</h3>
-                    <p>Mariano Quinto Alarilla Polytechnic College</p>
-                </div>
-            </div>
-
+        <!-- Technical Tools Section -->
+        <div class="card">
+            <h2>Software & Tools Proficiency</h2>
+            <ul>
+                <li><strong>CRMs & Work Management:</strong> Salesforce, Jobber, Zendesk</li>
+                <li><strong>Design & Marketing:</strong> Canva, Meta Ads Manager, Social Media Schedulers</li>
+                <li><strong>Productivity Suites:</strong> Google Workspace (Sheets, Docs, Drive), MS Office Suite</li>
+                <li><strong>Communication:</strong> Slack, Zoom, MS Teams</li>
+                <li><strong>AI Tools:</strong> ChatGPT, Gemini</li>
+            </ul>
         </div>
-    </section>
 
-    <!-- FOOTER -->
+        <!-- Key Highlights Section -->
+        <div class="card">
+            <h2>Work Highlights & Achievements</h2>
+            <ul>
+                <li><strong>Workflow Optimization:</strong> Streamlined documentation workflows and tracking checklists, reducing turnaround times by nearly 25%.</li>
+                <li><strong>Real-Time Dispatch & Field Support:</strong> Coordinated live scheduling, routed field technicians efficiently, and triaged high-priority operational requests under strict SLAs.</li>
+                <li><strong>Permitting & Compliance Tracking:</strong> Followed up consistently with municipal offices, utility companies, and field inspectors to eliminate project bottlenecks.</li>
+                <li><strong>End-to-End VA Capabilities:</strong> Combined strong operational management with creative assets, administrative data management, and digital campaign capabilities.</li>
+            </ul>
+        </div>
+    </div>
+
     <footer>
-        <h2>John Doe P. Mayor</h2>
-        <p>Solar Project Coordinator • Compliance Specialist • Operations Support</p>
-        <p>© 2026 John Doe Mayor. All rights reserved.</p>
+        <p>&copy; 2026 John Doe P. Mayor. All rights reserved.</p>
     </footer>
 
 </body>
 </html>
-
